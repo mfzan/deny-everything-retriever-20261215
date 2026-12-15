@@ -329,6 +329,13 @@ def draw_scene():
     d.ellipse(404, 462, 452, 492, fill=(244, 190, 150))
     d.ellipse(572, 462, 620, 492, fill=(244, 190, 150))
 
+    # Red collar with a gold tag: a respectable, law-abiding dog.
+    d.rounded_rect(440, 552, 584, 584, 16, fill=(190, 60, 55),
+                   outline=(150, 42, 40), width=3)
+    d.ellipse(497, 578, 527, 608, fill=GOLD_LIGHT, outline=GOLD_DARK,
+              width=3)
+    d.ellipse(508, 587, 516, 595, fill=GOLD_DARK)
+
     # ---- Fluff everywhere ----
     # Airborne puffs
     for _ in range(26):
