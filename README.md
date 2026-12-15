@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-bryanphan-deny-everything-the-golden-retriever-sofa-a1738a9f/mfzan/deny-everything-retriever-20261215/rank.svg)](https://make.fun/bounty/u-bryanphan-deny-everything-the-golden-retriever-sofa-a1738a9f/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-deny-everything-the-golden-retriever-sofa-a1738a9f)
 [![reward](https://make.fun/badge/u-bryanphan-deny-everything-the-golden-retriever-sofa-a1738a9f/mfzan/deny-everything-retriever-20261215/reward.svg)](https://make.fun/bounty/u-bryanphan-deny-everything-the-golden-retriever-sofa-a1738a9f?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-deny-everything-the-golden-retriever-sofa-a1738a9f)
 
-Editorial cartoon drawn with PIL: a golden retriever planted proudly in an exploded teal sofa cushion, fluff everywhere, deadpan nothing-happened stare.
+Editorial cartoon drawn with a pure-stdlib rasterizer (no PIL needed): a golden retriever planted proudly in an exploded teal sofa cushion, fluff everywhere, deadpan nothing-happened stare.
 
 ## Run it
 
