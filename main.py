@@ -185,6 +185,13 @@ def draw_scene():
     for cx, cy, r in [(210, 760, 38), (814, 760, 38), (452, 862, 34)]:
         puff(d, cx, cy, r, rng, fill=FLUFF_SHADE)
 
+    # Paw-print trail through the fluff drifts on the rug — the
+    # getaway route he is also denying.
+    for cx, cy in [(300, 940), (392, 918), (640, 918), (724, 940)]:
+        d.ellipse([cx - 16, cy - 10, cx + 16, cy + 12], fill=FLUFF_SHADE)
+        for dx in (-20, -7, 7, 20):
+            d.ellipse([cx + dx - 6, cy - 24, cx + dx + 6, cy - 12], fill=FLUFF_SHADE)
+
     return img
 
 
